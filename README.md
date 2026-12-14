@@ -1,0 +1,2 @@
+# Koztomsell
+Tienda online 
